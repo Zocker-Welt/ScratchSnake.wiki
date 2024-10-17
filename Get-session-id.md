@@ -9,4 +9,6 @@ __*In safari you won't be able to do this*__
 5. In Storage click on "Cookies"
 6. In Cookies click on "https://scratch.mit.edu"
 7. Find the cookie named ```scratchsessionsid```, the value is your session id
+
+How it look like in my browser (Opera GX)
 ![](https://github.com/Zocker-Welt/ScratchSnake/blob/main/wiki/cookies.png)
