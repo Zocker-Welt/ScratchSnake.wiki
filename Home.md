@@ -49,6 +49,21 @@ cloud.set_var("variable_name", "value") # variable_name doesn't need to have the
 cloud.get_var("variable_name") # variable_name doesn't need to have the ☁ char
 ```
 
+# Encoding / Decoding
+Scratch Snake has a built-in encoder.
+Download the scratch encoder sprite: https://github.com/Zocker-Welt/ScratchSnake/blob/main/assets/Encoder.sprite3
+
+**Import the module:**
+```python
+import encoder
+```
+
+**Functions:**
+```python
+encoder.encode("text") # Return's the encoded text
+encoder.decode("984958") # Return's the decoded text
+```
+
 # User
 **Import the module:**
 ```python
