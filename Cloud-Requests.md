@@ -59,3 +59,7 @@ When the block is running it sends a **ping** request. The data returned by the 
 
 
 ![](https://github.com/Zocker-Welt/ScratchSnake/blob/main/wiki/screenshot_cloud_request.png)
+
+# Examples
+**Script that loads your message count**
+![](https://github.com/Zocker-Welt/ScratchSnake/blob/main/wiki/example_cloud_request_1.png)
