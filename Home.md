@@ -27,7 +27,7 @@ You need to have the language Python installed. Download it here: https://www.py
 **json**
 
 
-# Cloud
+# Cloud variables
 **Import the module:**
 ```python
 from cloud import Cloud
