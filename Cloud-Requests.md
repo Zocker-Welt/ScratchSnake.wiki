@@ -62,4 +62,44 @@ When the block is running it sends a **ping** request. The data returned by the 
 
 # Examples
 **Script that loads your message count**
-![](https://github.com/Zocker-Welt/ScratchSnake/blob/main/wiki/example_cloud_request_1.png)
+
+![](https://github.com/Zocker-Welt/ScratchSnake/blob/main/wiki/cloud_requests_example1.png)
+```python
+from cloud import Cloud
+import encoder
+
+API_keys = {
+    "name" : "username",
+    "key" : "session_id",
+    "id" : "project_id"
+}
+
+cloud = Cloud()
+cloud.newObject(API_keys["name"], API_keys["key"], API_keys["id"])
+
+def sum(arg1, arg2):
+    return int(arg1) + int(arg2)
+
+last_request = "None"
+
+while True:
+    request = cloud.get_var("REQUEST")
+    if request != last_request and request != None:
+        last_request = request
+
+        request = encoder.decode(request)
+        request_parts = request.split("@")
+        id = request_parts[0]
+        name = request_parts[1]
+        args = list(request_parts[2:])
+        
+        if name == "sum":
+            response = f"{id}@{sum(args[0], args[1])}"
+        
+        cloud.set_var("RESPONSE", encoder.encode(str(response)))
+
+```
+# Features
+**1.** Free request name
+**2.** Short code -> faster
+**3.** Can send a lot of arguments
