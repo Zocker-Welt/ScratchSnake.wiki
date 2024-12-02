@@ -47,3 +47,15 @@ while True:
         cloud.set_var("RESPONSE", encoder.encode(str(response)))
 
 ```
+
+
+Now go to your scratch project
+
+
+![](https://github.com/Zocker-Welt/ScratchSnake/blob/main/wiki/block_12_2_2024-7_16_55%20PM.png)
+
+
+When the block is running it sends a **ping** request. The data returned by the function is returned to the project.
+
+
+![](https://github.com/Zocker-Welt/ScratchSnake/blob/main/wiki/screenshot_cloud_request.png)
