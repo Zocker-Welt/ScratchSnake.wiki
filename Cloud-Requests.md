@@ -12,6 +12,7 @@
 
 Scratch Snake has a built-in request handler. Download the scratch request sprite: https://github.com/Zocker-Welt/ScratchSnake/blob/main/assets/Requests.sprite3
 
+# Cloud requests tutorial
 **How to use it**
 ```python
 from cloud import Cloud
