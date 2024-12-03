@@ -1,3 +1,15 @@
+```
+ __ __ __     __ __ __   __ __ __    __ _     __ __ __   __ __ __   __   __
+/  __ __/    /   _ __/  /  __ __/   /    \   /__   __/  /   _ __/  / /__/ /     
+\__ __  \   /   /__ _  /   __  \   /  /\  \    /  /    /   /__ _  /  __  /    
+/__ __ _/  /__ __ __/ /__ /  \__\ /_ /  \_ \  /__/    /__ __ __/ /_/  /_/
+
+         __ __ __     __   __    __ _     __  __      __ __ __
+        /  __ __/    /  \ /  /  /    \   |  |/ /    /   __ __/
+        \__ __  \   /  / \  /  /  /\  \  |     \   /   __ __/
+        /__ __ _/  /__/ \__/  /__/  \__\ |__|\__\ /__ __ __/
+```
+
 Scratch Snake has a built-in request handler. Download the scratch request sprite: https://github.com/Zocker-Welt/ScratchSnake/blob/main/assets/Requests.sprite3
 
 **How to use it**
