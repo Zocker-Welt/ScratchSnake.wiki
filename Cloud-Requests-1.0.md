@@ -115,6 +115,6 @@ while True:
 # Features
 **1.** Free request name
 
-**2.** Short code -> faster
+**2.** Long code -> faster
 
 **3.** Can send a lot of arguments
